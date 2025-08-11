@@ -1,0 +1,3 @@
+id_ponto,tipo_ponto,coordenada_x,coordenada_y,rack,u,observacoes
+P001,Tomada,10,20,R01,10,"Sala recepção"
+P002,Tomada,30,20,R01,11,"Sala 1"

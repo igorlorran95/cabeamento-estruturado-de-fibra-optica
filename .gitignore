@@ -1,0 +1,6 @@
+# Node / Python / common ignores
+.DS_Store
+*.pyc
+__pycache__/
+*.sqlite
+/env/
